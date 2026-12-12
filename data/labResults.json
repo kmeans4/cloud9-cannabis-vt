@@ -1,0 +1,584 @@
+[
+  {
+    "cultivar": "Blueberry Pie",
+    "lot": "SCLT0203-020-003",
+    "matrix": "Flower",
+    "lab": "Onward Analytics",
+    "tested": "2026-09-08",
+    "thc": 24.185,
+    "cannabinoids": 28.257,
+    "moisture": 11.79,
+    "waterActivity": 0.53,
+    "passed": [
+      "Moisture & water activity",
+      "Pathogens",
+      "Pesticides"
+    ],
+    "reports": {
+      "potency": "Blueberry-Pie-Potency-Lot-20.pdf",
+      "pathogens": "Blueberry-Pie-Pathogens-Lot-20.pdf",
+      "pesticides": "Pesticides-Lot-20.pdf"
+    }
+  },
+  {
+    "cultivar": "Golden Goat",
+    "lot": "SCLT0203-020-002",
+    "matrix": "Flower",
+    "lab": "Onward Analytics",
+    "tested": "2026-09-08",
+    "thc": 19.408,
+    "cannabinoids": 22.388,
+    "moisture": 11.9,
+    "waterActivity": 0.54,
+    "passed": [
+      "Moisture & water activity",
+      "Pathogens",
+      "Pesticides"
+    ],
+    "reports": {
+      "potency": "Golden-Goat-Potency-Lot-20.pdf",
+      "pathogens": "Golden-Goat-Pathogens-Lot-20.pdf",
+      "pesticides": "Pesticides-Lot-20.pdf"
+    }
+  },
+  {
+    "cultivar": "Mule Fuel",
+    "lot": "SCLT0203-020-001",
+    "matrix": "Flower",
+    "lab": "Onward Analytics",
+    "tested": "2026-08-27",
+    "thc": 24.934,
+    "cannabinoids": 29.011,
+    "moisture": 12.29,
+    "waterActivity": 0.56,
+    "passed": [
+      "Moisture & water activity",
+      "Pathogens",
+      "Pesticides"
+    ],
+    "reports": {
+      "potency": "Mule-Fuel-Potency-Lot-20.pdf",
+      "pathogens": "Mule-Fuel-Pathogens-Lot-20.pdf",
+      "pesticides": "Pesticides-Lot-20.pdf"
+    },
+    "note": "The lab spells the sample name “Muel Fuel” on both reports."
+  },
+  {
+    "cultivar": "Gas Light",
+    "lot": "SCLT0203-019-004",
+    "matrix": "Flower, cured",
+    "lab": "Bia Diagnostics",
+    "tested": "2026-07-02",
+    "thc": 29.33,
+    "cannabinoids": 34.33,
+    "moisture": 11.5,
+    "waterActivity": 0.575,
+    "reports": {
+      "potency": "BIA260629S0646---cloud-9---gas-light.pdf",
+      "pathogens": "Gas-Light-Path-Lot-19.pdf",
+      "pesticides": "BIA260522S0359---cloud-9---mf-gg-rc-gl-sc.pdf"
+    }
+  },
+  {
+    "cultivar": "Randy's Candy",
+    "lot": "SCLT0203-019-003",
+    "matrix": "Flower, cured",
+    "lab": "Bia Diagnostics",
+    "tested": "2026-06-09",
+    "thc": 24.15,
+    "cannabinoids": 29.1,
+    "moisture": 11.3,
+    "waterActivity": 0.567,
+    "reports": {
+      "potency": "BIA260605S0198---cloud-9---randys-candy.pdf",
+      "pathogens": "Randys-Candy-Path-Lot-19.pdf",
+      "pesticides": "BIA260522S0359---cloud-9---mf-gg-rc-gl-sc.pdf"
+    }
+  },
+  {
+    "cultivar": "Golden Goat",
+    "lot": "SCLT0203-019-002",
+    "matrix": "Flower, cured",
+    "lab": "Bia Diagnostics",
+    "tested": "2026-06-09",
+    "thc": 27.94,
+    "cannabinoids": 32.56,
+    "moisture": 10.5,
+    "waterActivity": 0.524,
+    "reports": {
+      "potency": "BIA260605S0197---cloud-9---golden-goat.pdf",
+      "pathogens": "Golden-Goat-Path-Lot-19.pdf",
+      "pesticides": "BIA260522S0359---cloud-9---mf-gg-rc-gl-sc.pdf"
+    }
+  },
+  {
+    "cultivar": "Mule Fuel",
+    "lot": "SCLT0203-019-001",
+    "matrix": "Flower, cured",
+    "lab": "Bia Diagnostics",
+    "tested": "2026-05-26",
+    "thc": 30.04,
+    "cannabinoids": 35.19,
+    "moisture": 11.4,
+    "waterActivity": 0.562,
+    "reports": {
+      "potency": "BIA260522S0354---cloud-9---mule-fuel.pdf",
+      "pesticides": "BIA260522S0359---cloud-9---mf-gg-rc-gl-sc.pdf"
+    }
+  },
+  {
+    "cultivar": "Blueberry Pie",
+    "lot": "SCLT0203-018-004",
+    "matrix": "Flower, cured",
+    "lab": "Bia Diagnostics",
+    "tested": "2026-02-03",
+    "thc": 29.55,
+    "cannabinoids": 35.22,
+    "moisture": 9.4,
+    "waterActivity": 0.455,
+    "reports": {
+      "potency": "18-004-Blueberry-pie.pdf",
+      "pesticides": "Pesticides_3.pdf"
+    }
+  },
+  {
+    "cultivar": "Gas Light",
+    "lot": "SCLT0203-018-003",
+    "matrix": "Flower, cured",
+    "lab": "Bia Diagnostics",
+    "tested": "2026-02-03",
+    "thc": 28.51,
+    "cannabinoids": 33.94,
+    "moisture": 9.5,
+    "waterActivity": 0.464,
+    "reports": {
+      "potency": "18-003-Gas-Light.pdf",
+      "pesticides": "Pesticides_3.pdf"
+    }
+  },
+  {
+    "cultivar": "Randy's Candy",
+    "lot": "SCLT0203-018-002",
+    "matrix": "Flower, cured",
+    "lab": "Bia Diagnostics",
+    "tested": "2026-02-03",
+    "thc": 28.05,
+    "cannabinoids": 33.38,
+    "moisture": 9.9,
+    "waterActivity": 0.484,
+    "reports": {
+      "potency": "18-002-Randy_s-candy.pdf",
+      "pesticides": "Pesticides_3.pdf"
+    }
+  },
+  {
+    "cultivar": "Mule Fuel",
+    "lot": "SCLT0203-018-001",
+    "matrix": "Flower, cured",
+    "lab": "Bia Diagnostics",
+    "tested": "2026-02-03",
+    "thc": 34.52,
+    "cannabinoids": 40.47,
+    "moisture": 12.6,
+    "waterActivity": 0.624,
+    "reports": {
+      "potency": "18-001-Mule-fuel.pdf",
+      "pesticides": "Pesticides_3.pdf"
+    }
+  },
+  {
+    "cultivar": "Animal Tsunami",
+    "lot": "SCLT0203-017-003",
+    "matrix": "Flower, cured",
+    "lab": "Bia Diagnostics",
+    "tested": "2025-10-22",
+    "thc": 26.93,
+    "cannabinoids": 32.23,
+    "moisture": 10.3,
+    "waterActivity": 0.514,
+    "reports": {
+      "potency": "Animal-Tsunami---003.pdf",
+      "pesticides": "BIA251021S0649---cloud-9---0203-17-pest.pdf"
+    }
+  },
+  {
+    "cultivar": "Golden Goat",
+    "lot": "SCLT0203-017-002",
+    "matrix": "Flower, cured",
+    "lab": "Bia Diagnostics",
+    "tested": "2025-10-22",
+    "thc": 25.76,
+    "cannabinoids": 31.05,
+    "moisture": 10.5,
+    "waterActivity": 0.523,
+    "reports": {
+      "potency": "Golden-Goat---002.pdf",
+      "pesticides": "BIA251021S0649---cloud-9---0203-17-pest.pdf"
+    }
+  },
+  {
+    "cultivar": "Mule Fuel",
+    "lot": "SCLT0203-017-001",
+    "matrix": "Flower, cured",
+    "lab": "Bia Diagnostics",
+    "tested": "2025-10-22",
+    "thc": 29.71,
+    "cannabinoids": 35.96,
+    "moisture": 10.2,
+    "waterActivity": 0.507,
+    "reports": {
+      "potency": "Mule-Fuel---001.pdf",
+      "pesticides": "BIA251021S0649---cloud-9---0203-17-pest.pdf"
+    }
+  },
+  {
+    "cultivar": "Golden Goat",
+    "lot": "SCLT0203-015-003",
+    "matrix": "Flower, cured",
+    "lab": "Bia Diagnostics",
+    "tested": "2025-08-01",
+    "thc": 26.6,
+    "cannabinoids": 31.82,
+    "moisture": 11.3,
+    "waterActivity": 0.565,
+    "reports": {
+      "potency": "Golden-Goat_2.pdf",
+      "pesticides": "BIA250724S0007---cloud-9---Pesticide-composite-gcasgg.pdf"
+    }
+  },
+  {
+    "cultivar": "Ape Shit",
+    "lot": "SCLT0203-015-002",
+    "matrix": "Flower, cured",
+    "lab": "Bia Diagnostics",
+    "tested": "2025-07-28",
+    "thc": 25.75,
+    "cannabinoids": 30.8,
+    "moisture": 11.2,
+    "waterActivity": 0.559,
+    "reports": {
+      "potency": "ApeShit.pdf",
+      "pesticides": "BIA250724S0007---cloud-9---Pesticide-composite-gcasgg.pdf"
+    }
+  },
+  {
+    "cultivar": "Garlic Crusher",
+    "lot": "SCLT0203-015-001",
+    "matrix": "Flower, cured",
+    "lab": "Bia Diagnostics",
+    "tested": "2025-07-28",
+    "thc": 29.88,
+    "cannabinoids": 36.35,
+    "moisture": 11.2,
+    "waterActivity": 0.56,
+    "reports": {
+      "potency": "GarlicCrusher.pdf",
+      "pesticides": "BIA250724S0007---cloud-9---Pesticide-composite-gcasgg.pdf"
+    }
+  },
+  {
+    "cultivar": "Gypsy Road",
+    "lot": "SCLT0203-014-003",
+    "matrix": "Flower, cured",
+    "lab": "Bia Diagnostics",
+    "tested": "2025-05-12",
+    "thc": 22.86,
+    "cannabinoids": 27.11,
+    "moisture": 10.5,
+    "waterActivity": 0.532,
+    "reports": {
+      "potency": "Gypsy-Road.pdf",
+      "pesticides": "BIA250502S0029---cloud-9---sclt0203-14-1.pdf"
+    }
+  },
+  {
+    "cultivar": "Mule Fuel",
+    "lot": "SCLT0203-014-002",
+    "matrix": "Flower, cured",
+    "lab": "Bia Diagnostics",
+    "tested": "2025-05-05",
+    "thc": 32.41,
+    "cannabinoids": 38.13,
+    "moisture": 10.4,
+    "waterActivity": 0.531,
+    "reports": {
+      "potency": "Mule-Fuel.pdf",
+      "pesticides": "BIA250502S0029---cloud-9---sclt0203-14-1.pdf"
+    }
+  },
+  {
+    "cultivar": "Golden Goat",
+    "lot": "SCLT0203-014-001",
+    "matrix": "Flower, cured",
+    "lab": "Bia Diagnostics",
+    "tested": "2025-05-05",
+    "thc": 28.92,
+    "cannabinoids": 34.05,
+    "moisture": 10.3,
+    "waterActivity": 0.528,
+    "reports": {
+      "potency": "Golden-Goat_1.pdf",
+      "pesticides": "BIA250502S0029---cloud-9---sclt0203-14-1.pdf"
+    }
+  },
+  {
+    "cultivar": "Strawnana",
+    "lot": "SCLT0203-013-003",
+    "matrix": "Flower, cured",
+    "lab": "Bia Diagnostics",
+    "tested": "2025-01-29",
+    "thc": 21.39,
+    "cannabinoids": 25.44,
+    "moisture": 10.7,
+    "waterActivity": 0.608,
+    "reports": {
+      "potency": "Strawnana-13-03.pdf",
+      "pesticides": "Pesticides_2.pdf"
+    },
+    "note": "The lab prints the sample name as Scl20303-13-03."
+  },
+  {
+    "cultivar": "Monkey Mints",
+    "lot": "SCLT0203-013-002",
+    "matrix": "Flower, cured",
+    "lab": "Bia Diagnostics",
+    "tested": "2025-01-29",
+    "thc": 21.56,
+    "cannabinoids": 25.19,
+    "moisture": 11.1,
+    "waterActivity": 0.618,
+    "reports": {
+      "potency": "Monkey-Mints-13-02.pdf",
+      "pesticides": "Pesticides_2.pdf"
+    }
+  },
+  {
+    "cultivar": "Sour Chem",
+    "lot": "SCLT0203-013-001",
+    "matrix": "Flower, cured",
+    "lab": "Bia Diagnostics",
+    "tested": "2025-01-28",
+    "thc": 26.16,
+    "cannabinoids": 31.47,
+    "moisture": 12.1,
+    "waterActivity": 0.645,
+    "reports": {
+      "potency": "Sour-Chem-13-01.pdf",
+      "pesticides": "Pesticides_2.pdf"
+    }
+  },
+  {
+    "cultivar": "Animal Tsunami",
+    "lot": "SCLT0203-012-003",
+    "matrix": "Flower, cured",
+    "lab": "Bia Diagnostics",
+    "tested": "2024-10-15",
+    "thc": 26.11,
+    "cannabinoids": 30.23,
+    "moisture": 11.7,
+    "waterActivity": 0.583,
+    "reports": {
+      "potency": "Animal-Tsunami.pdf",
+      "pesticides": "Pesticides_1.pdf"
+    }
+  },
+  {
+    "cultivar": "Golden Goat",
+    "lot": "SCLT0203-012-002",
+    "matrix": "Flower, cured",
+    "lab": "Bia Diagnostics",
+    "tested": "2024-10-15",
+    "thc": 27.93,
+    "cannabinoids": 32.55,
+    "moisture": 11.3,
+    "waterActivity": 0.567,
+    "reports": {
+      "potency": "Golden-Goat.pdf",
+      "pesticides": "Pesticides_1.pdf"
+    }
+  },
+  {
+    "cultivar": "Corey Haim",
+    "lot": "SCLT0203-012-001",
+    "matrix": "Flower, cured",
+    "lab": "Bia Diagnostics",
+    "tested": "2024-10-15",
+    "thc": 23.63,
+    "cannabinoids": 27.8,
+    "moisture": 11.2,
+    "waterActivity": 0.561,
+    "reports": {
+      "potency": "Corey-Haim.pdf",
+      "pesticides": "Pesticides_1.pdf"
+    }
+  },
+  {
+    "cultivar": "GMS",
+    "lot": "SCLT0203-011-004",
+    "matrix": "Flower, cured",
+    "lab": "Bia Diagnostics",
+    "tested": "2024-07-30",
+    "thc": 22.82,
+    "cannabinoids": 27.15,
+    "moisture": 11.3,
+    "waterActivity": 0.567,
+    "reports": {
+      "potency": "GMS.pdf",
+      "pesticides": "Pesticides.pdf"
+    }
+  },
+  {
+    "cultivar": "Strawnana",
+    "lot": "SCLT0203-011-003",
+    "alias": "SCLT0203-010-003",
+    "matrix": "Flower, cured",
+    "lab": "Bia Diagnostics",
+    "tested": "2024-07-30",
+    "thc": 25.11,
+    "cannabinoids": 29.95,
+    "moisture": 11.6,
+    "waterActivity": 0.579,
+    "reports": {
+      "potency": "Strawnana.pdf",
+      "pesticides": "Pesticides.pdf"
+    }
+  },
+  {
+    "cultivar": "Gorilla Nut",
+    "lot": "SCLT0203-011-002",
+    "alias": "SCLT0203-010-002",
+    "matrix": "Flower, cured",
+    "lab": "Bia Diagnostics",
+    "tested": "2024-07-30",
+    "thc": 26.58,
+    "cannabinoids": 32.64,
+    "moisture": 11.3,
+    "waterActivity": 0.567,
+    "reports": {
+      "potency": "Gorilla-Nut.pdf",
+      "pesticides": "Pesticides.pdf"
+    }
+  },
+  {
+    "cultivar": "Sour Chem",
+    "lot": "SCLT0203-011-001",
+    "alias": "SCLT0203-010-001",
+    "matrix": "Flower, cured",
+    "lab": "Bia Diagnostics",
+    "tested": "2024-07-30",
+    "thc": 28.21,
+    "cannabinoids": 33.59,
+    "moisture": 11.4,
+    "waterActivity": 0.571,
+    "reports": {
+      "potency": "Sour-Chem.pdf",
+      "pesticides": "Pesticides.pdf"
+    }
+  },
+  {
+    "cultivar": "Sour Chem",
+    "lot": "SCLT0203-010-003",
+    "matrix": "Flower",
+    "lab": "Bia Diagnostics",
+    "tested": "2024-04-02",
+    "thc": 24.47,
+    "cannabinoids": 28.78,
+    "moisture": 12.7,
+    "reports": {
+      "potency": "Sour-Chem-Cannabinoid-Report.pdf",
+      "terpenes": "Sour-Chem-Terpene-Report.pdf",
+      "pathogens": "Sour-Chem-Pathogen-Report.pdf"
+    }
+  },
+  {
+    "cultivar": "Animal Tsunami",
+    "lot": "SCLT0203-010-002",
+    "matrix": "Flower",
+    "lab": "Bia Diagnostics",
+    "tested": "2024-04-02",
+    "thc": 25.21,
+    "cannabinoids": 29.02,
+    "moisture": 12.72,
+    "reports": {
+      "potency": "Animal-Tsunami-Cannabinoid-Report.pdf",
+      "terpenes": "Animal-Tsunami-Terpene-Report.pdf",
+      "pathogens": "Animal-Tsunami-Pathogen-Report.pdf"
+    }
+  },
+  {
+    "cultivar": "White Truffle",
+    "lot": "SCLT0203-010-001",
+    "matrix": "Flower",
+    "lab": "Bia Diagnostics",
+    "tested": "2024-04-02",
+    "thc": 16.5,
+    "cannabinoids": 19.22,
+    "moisture": 10.3,
+    "reports": {
+      "potency": "White-Truffle-Cannabinoid-Report.pdf",
+      "terpenes": "White-Truffle-Terpene-Report.pdf",
+      "pathogens": "White-Truffle-Pathogen-Report.pdf"
+    }
+  },
+  {
+    "cultivar": "Gorilla Nut",
+    "lot": "SCLT0203-009-002",
+    "matrix": "Flower",
+    "lab": "Bia Diagnostics",
+    "tested": "2023-12-21",
+    "thc": 22.07,
+    "cannabinoids": 27.06,
+    "moisture": 12.62,
+    "reports": {
+      "potency": "Gorilla-nut-lot9-thc.pdf",
+      "terpenes": "Open-Gorilla-nut-terp-lot9.pdf",
+      "archive": "G-nut-path.pdf"
+    },
+    "note": "The archived pathogen report is labeled SCLT0203-07. It does not verify this batch."
+  },
+  {
+    "cultivar": "Grape Jubilee",
+    "lot": "SCLT0203-009-001",
+    "matrix": "Flower",
+    "lab": "Bia Diagnostics",
+    "tested": "2023-12-21",
+    "thc": 15.5,
+    "cannabinoids": 18.32,
+    "moisture": 13.11,
+    "reports": {
+      "potency": "Grape-lot9-thc.pdf",
+      "terpenes": "Grape-lot9-terp.pdf",
+      "pathogens": "Grape-jubilee-path.pdf"
+    }
+  },
+  {
+    "cultivar": "White Truffle",
+    "lot": "SCLT0203-008-002",
+    "matrix": "Flower",
+    "lab": "Bia Diagnostics",
+    "tested": "2023-10-11",
+    "thc": 20.77,
+    "cannabinoids": 24.15,
+    "moisture": 10.43,
+    "reports": {
+      "potency": "White-Truffle-Cannabinoid.pdf",
+      "terpenes": "White-Truffle---Terps.pdf",
+      "pathogens": "Pathogen.pdf"
+    }
+  },
+  {
+    "cultivar": "Monkey Mints",
+    "lot": "SCLT0203-008-001",
+    "matrix": "Flower",
+    "lab": "Bia Diagnostics",
+    "tested": "2023-10-11",
+    "thc": 19.5,
+    "cannabinoids": 22.98,
+    "moisture": 11.71,
+    "reports": {
+      "potency": "Monkey-Mints-Cannabinoid.pdf",
+      "terpenes": "Monkey-Mints---Terps.pdf",
+      "pathogens": "Pathogen.pdf"
+    }
+  }
+]

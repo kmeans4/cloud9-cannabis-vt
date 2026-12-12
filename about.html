@@ -1,110 +1,413 @@
-<!DOCTYPE html><!--  This site was created in Webflow. https://webflow.com  --><!--  Last Published: Thu Feb 19 2026 01:43:13 GMT+0000 (Coordinated Universal Time)  -->
-<html data-wf-page="65244428b894f8792863cdb9" data-wf-site="6511d176a82b3561dcddfbc0">
+<!doctype html>
+<html lang="en" class="verifying">
 <head>
   <meta charset="utf-8">
-  <title>About</title>
-  <meta content="About" property="og:title">
-  <meta content="About" property="twitter:title">
-  <meta content="width=device-width, initial-scale=1" name="viewport">
-  <meta content="Webflow" name="generator">
-  <link href="css/normalize.css" rel="stylesheet" type="text/css">
-  <link href="css/webflow.css" rel="stylesheet" type="text/css">
-  <link href="css/cloud9cannabis.webflow.css" rel="stylesheet" type="text/css">
-  <link href="https://fonts.googleapis.com" rel="preconnect">
-  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin="anonymous">
-  <script src="https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js" type="text/javascript"></script>
-  <script type="text/javascript">WebFont.load({  google: {    families: ["Exo:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic","Varela:400","Oswald:200,300,400,500,600,700","Anton:300,400,500,600,700","Inter:300,400,500,600,700"]  }});</script>
-  <script type="text/javascript">!function(o,c){var n=c.documentElement,t=" w-mod-";n.className+=t+"js",("ontouchstart"in o||o.DocumentTouch&&c instanceof DocumentTouch)&&(n.className+=t+"touch")}(window,document);</script>
-  <link href="images/favicon.png" rel="shortcut icon" type="image/x-icon">
-  <link href="images/webclip.png" rel="apple-touch-icon">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B100D">
+  <title>About Carl Means &amp; Cloud 9 Cannabis | Walden, Vermont</title>
+  <meta name="description" content="Meet founder Carl Means and discover the organic growing practices behind Cloud 9, a Tier 1 indoor cannabis cultivator in Walden, Vermont.">
+  <link rel="canonical" href="https://cloud9cannavt.com/about">
+  <meta property="og:title" content="About Carl Means &amp; Cloud 9 Cannabis | Walden, Vermont">
+  <meta property="og:description" content="Meet founder Carl Means and discover the organic growing practices behind Cloud 9, a Tier 1 indoor cannabis cultivator in Walden, Vermont.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Cloud 9 Cannabis">
+  <meta property="og:url" content="https://cloud9cannavt.com/about">
+  <meta property="og:image" content="https://cloud9cannavt.com/images/editorial/carl.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/images/favicon.png">
+  <link rel="apple-touch-icon" href="/images/webclip.png">
+  <link rel="preload" href="/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/vendor/lenis.css">
+  <link rel="stylesheet" href="/css/site.css">
+  <link rel="stylesheet" href="/css/collection.css">
+  <link rel="stylesheet" href="/css/vault.css">
+  <link rel="stylesheet" href="/css/closing.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+  <link rel="stylesheet" href="/css/craft.css">
+  <link rel="stylesheet" href="/css/founder.css">
+  <script defer src="/js/site.js"></script>
+  <script defer src="/vendor/gsap.min.js"></script>
+  <script defer src="/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="/vendor/lenis.min.js"></script>
+  <script defer src="/js/motion.js"></script>
+  <script defer src="/js/craft.js"></script>
+  <noscript><style>#age {display:block;position:fixed;inset:0;z-index:1000} .gate-buttons button{display:none}</style></noscript>
 </head>
-<body class="body-3">
-  <div bind="38fb05eb-b53c-9c7e-48f9-52dc770bd80c" class="navbar-logo-left">
-    <div bind="38fb05eb-b53c-9c7e-48f9-52dc770bd80d" data-animation="default" data-collapse="medium" data-duration="400" data-easing="ease" data-easing2="ease" role="banner" class="navbar-logo-left-container shadow-three w-nav">
-      <div class="container">
-        <div class="navbar-wrapper">
-          <div class="nav">
-            <a href="index.html" class="nav__item w-inline-block">
-              <div class="nav__indicator twitter"></div>
-              <div class="nav__item-bg"><img src="images/Just-Cloud-white-outline.png" loading="lazy" alt="" class="nav__icon cloud9">
-                <div class="nav__label">Home</div>
-              </div>
-            </a>
-            <a href="cultivars.html" class="nav__item w-inline-block">
-              <div class="nav__item-bg"><img src="images/DNA.png" loading="lazy" alt="" class="nav__icon">
-                <div class="nav__label">Cultivars</div>
-              </div>
-              <div class="nav__indicator facebook"></div>
-            </a>
-            <a href="about.html" aria-current="page" class="nav__item w-inline-block w--current">
-              <div class="nav__item-bg"><img src="images/user.svg" loading="lazy" alt="" class="nav__icon">
-                <div class="nav__label">About</div>
-              </div>
-              <div class="nav__indicator dribbble"></div>
-            </a>
-            <a href="labresults.html" class="nav__item w-inline-block">
-              <div class="nav__item-bg"><img src="images/testing-icon.png" loading="lazy" alt="" class="nav__icon">
-                <div class="nav__label">Testing</div>
-              </div>
-              <div class="nav__indicator youtube"></div>
-            </a>
+<body class="about">
+  <dialog id="age" aria-modal="true" aria-labelledby="age-heading" aria-describedby="age-question" data-lenis-prevent>
+  <div class="curtain">
+    <picture class="gate-landscape"><source media="(max-width: 650px)" srcset="/images/editorial/ridges-sm.webp"><img src="/images/editorial/ridges.webp" fetchpriority="high" alt=""></picture>
+    <div class="gate-top micro"><span><svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#map-pin"></use></svg> Walden, Vermont</span><span><svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#shield-check"></use></svg> VT License: SCLT-0203</span></div>
+    <div class="gate-main">
+      <img class="gate-logo" width="112" height="78" src="/images/editorial/crest.webp" alt="">
+      <div class="ornament micro">Vermont craft cannabis</div>
+      <h2 id="age-heading">Welcome to <em>Cloud 9</em></h2>
+      <p id="age-question">You must be 21 or older to enter this site.</p>
+      <div class="gate-buttons">
+        <button class="btn amber" autofocus type="button" data-enter>I am 21 or Older <svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#arrow-right"></use></svg></button>
+        <a class="btn outline" href="https://www.healthvermont.gov/alcohol-drugs/lets-talk-cannabis" data-exit>Under 21 <svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#arrow-up-right"></use></svg></a>
+      </div>
+      <noscript>JavaScript is required to confirm your age.</noscript>
+    </div>
+    <div class="gate-warning"><p class="health">Cannabis has not been analyzed or approved by the Food and Drug Administration (FDA). For use by individuals 21 years of age and older or registered qualifying patient only. KEEP THIS PRODUCT AWAY FROM CHILDREN AND PETS. DO NOT USE IF PREGNANT OR BREASTFEEDING. Possession or use of cannabis may carry significant legal penalties in some jurisdictions and under federal law. It may not be transported outside of the state of Vermont. The effects of edible cannabis may be delayed by two hours or more. Cannabis may be habit forming and can impair concentration, coordination, and judgment. Persons 25 years and younger may be more likely to experience harm to the developing brain. It is against the law to drive or operate machinery when under the influence of this product. National Poison Control Center 1-800-222-1222.</p></div>
+  </div>
+</dialog>
+  <div class="progress" aria-hidden="true"></div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="wide">
+      <a class="brand" href="/" aria-label="Cloud 9 Cannabis home"><img src="/images/editorial/crest.webp" width="56" height="39" alt="">Cloud 9</a>
+      <nav aria-label="Primary"><a href="/">Home</a>
+<a href="/cultivars">Cultivars</a>
+<a href="/labresults">Lab Results</a>
+<a href="/about" aria-current="page">About</a>
+<a href="/#findus">Find in VT</a></nav>
+      <button type="button" data-inquiry="wholesale" class="btn outline">Wholesale Inquiries <svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#arrow-up-right"></use></svg></button>
+      <button class="menu-trigger round" aria-label="Open menu" title="Open menu" aria-haspopup="dialog" aria-controls="menu"><svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#menu"></use></svg></button>
+    </div>
+  </header>
+  <dialog id="menu" class="drawer" aria-modal="true" aria-label="Main menu" data-lenis-prevent>
+    <div class="drawer-head"><a class="brand" href="/" aria-label="Cloud 9 Cannabis home"><img src="/images/editorial/crest.webp" width="56" height="39" alt="">Cloud 9</a><button class="round" type="button" data-close aria-label="Close" title="Close"><svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#x"></use></svg></button></div>
+    <nav aria-label="Mobile"><a href="/">Home</a>
+<a href="/cultivars">Cultivars</a>
+<a href="/labresults">Lab Results</a>
+<a href="/about" aria-current="page">About</a>
+<a href="/#findus">Find in VT</a></nav>
+    <button type="button" data-inquiry="wholesale" class="btn amber">Wholesale Inquiries <svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#arrow-up-right"></use></svg></button>
+    <button class="inline" data-inquiry="general">Contact Carl <svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#mail"></use></svg></button>
+  </dialog>
+  <main tabindex="-1" id="main"><section class="story inside" aria-labelledby="story-title">
+    <div class="story-heading">
+      <div class="eyebrow">Founder &amp; Grower &nbsp; / &nbsp; Walden, VT</div>
+      <h1 id="story-title">Carl <em>Means</em></h1>
+    </div>
+    <img class="portrait" src="/images/editorial/carl.webp" width="486" height="512"
+      fetchpriority="high" alt="Carl Means in a field of cannabis on a foggy morning">
+    <div class="story-copy">
+      <blockquote>
+        <p>&ldquo;My cannabis story is one of growth, both in terms of plants and personal evolution.&rdquo;</p>
+      </blockquote>
+      <p>Carl started with a few plants in his bedroom, then worked on a 60,000-plant organic CBD farm. At Cloud 9, he keeps his Tier 1 indoor grow small enough to give each plant his full attention.</p>
+      <div class="story-actions">
+        <button type="button" class="btn amber" data-inquiry="general">Contact Carl <svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#mail"></use></svg></button>
+        <a href="#the-cloud-9-way" class="inline">The Cloud 9 Way <svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#arrow-down"></use></svg></a>
+      </div>
+    </div>
+  </section><section class="craft" id="the-cloud-9-way" aria-labelledby="craft-title">
+    <div class="journal">
+      <img src="/images/editorial/green-mountains.webp" alt="" loading="lazy" decoding="async" class="woodcut">
+      <div class="inside journal-spread">
+        <div class="journal-heading">
+          <div class="eyebrow">Field notes &nbsp; / &nbsp; Walden, VT</div>
+          <h2 id="craft-title">The Cloud&nbsp;9 <em>way.</em></h2>
+        </div>
+        <div class="prints" aria-hidden="true">
+          <figure class="journal-print" data-distance="0" style="--order:4">
+    <div class="print-paper">
+      <div class="print-field">
+        <div class="print-window"><img src="/images/editorial/canopy.webp" alt="" loading="lazy" decoding="async" ></div>
+
+      </div>
+      <figcaption><span>Under the canopy</span><span class="micro">Fig. 01</span></figcaption>
+    </div>
+    <div class="print-object fan-leaf"><img src="/images/editorial/fan-leaf.webp" alt="" loading="lazy" decoding="async" ></div>
+  </figure><figure class="journal-print" data-distance="1" style="--order:3">
+    <div class="print-paper">
+      <div class="print-field">
+        <div class="print-window"><img src="/images/editorial/indoor.webp" alt="" loading="lazy" decoding="async" ></div>
+
+      </div>
+      <figcaption><span>In the grow room</span><span class="micro">Fig. 02</span></figcaption>
+    </div>
+    <div class="print-object flowering-tip"><img src="/images/editorial/flowering-tip.webp" alt="" loading="lazy" decoding="async" ></div>
+  </figure><figure class="journal-print" data-distance="2" style="--order:2">
+    <div class="print-paper">
+      <div class="print-field">
+        <div class="print-window"><img src="/images/editorial/trim.webp" alt="" loading="lazy" decoding="async" ></div>
+
+      </div>
+      <figcaption><span>The finishing cut</span><span class="micro">Fig. 03</span></figcaption>
+    </div>
+    <div class="print-object snips"><img src="/images/editorial/snips.webp" alt="" loading="lazy" decoding="async" ></div>
+  </figure><figure class="journal-print" data-distance="3" style="--order:1">
+    <div class="print-paper">
+      <div class="print-field">
+        <div class="print-window"><img src="/images/editorial/flower.webp" alt="" loading="lazy" decoding="async" ></div>
+        <div class="lens"><img src="/images/editorial/flower.webp" alt="" loading="lazy" decoding="async" ></div>
+      </div>
+      <figcaption><span>A closer look</span><span class="micro">Fig. 04</span></figcaption>
+    </div>
+
+  </figure>
+          <div class="ink-stamp">
+            <svg viewBox="0 0 120 120">
+              <defs><path id="seal-rim" d="M 60 60 m -44 0 a 44 44 0 1 1 88 0 a 44 44 0 1 1 -88 0"/></defs>
+              <text><textPath href="#seal-rim" startOffset="25%">CLOUD 9 CANNABIS</textPath></text>
+              <text><textPath href="#seal-rim" startOffset="75%">WALDEN, VERMONT</textPath></text>
+            </svg>
+            <img src="/images/editorial/crest.webp" alt="" loading="lazy" decoding="async" >
           </div>
+        </div>
+        <div class="journal-notes">
+          <div class="journal-index" role="tablist" aria-label="Field notes">
+            <button type="button" class="micro" role="tab" id="stage-0" aria-controls="note-0" aria-selected="true" tabindex="0"><span>01</span> Grow</button><button type="button" class="micro" role="tab" id="stage-1" aria-controls="note-1" aria-selected="false" tabindex="-1"><span>02</span> Flower</button><button type="button" class="micro" role="tab" id="stage-2" aria-controls="note-2" aria-selected="false" tabindex="-1"><span>03</span> Finish</button><button type="button" class="micro" role="tab" id="stage-3" aria-controls="note-3" aria-selected="false" tabindex="-1"><span>04</span> Test</button>
+          </div>
+          <div class="journal-pages">
+            <article role="tabpanel" id="note-0" aria-labelledby="stage-0" tabindex="0">
+              <h3>Organic, small batches.</h3><p>In Walden, Vermont, we grow organically in small batches. That leaves us time to notice the differences between plants, even within a single cultivar.</p>
+            </article><article role="tabpanel" id="note-1" aria-labelledby="stage-1" tabindex="0" inert>
+              <h3>Tier 1 indoor.</h3><p>Inside our Tier 1 grow, each cultivar has its own season. We follow the flower, giving each batch the light and time it needs to finish.</p>
+            </article><article role="tabpanel" id="note-2" aria-labelledby="stage-2" tabindex="0" inert>
+              <h3>Hand-trimmed, slow-cured.</h3><p>We trim by hand and give the flower a slow cure. This last stretch brings out the aromas that tell one cultivar from the next.</p>
+            </article><article role="tabpanel" id="note-3" aria-labelledby="stage-3" tabindex="0" inert>
+              <h3>Third-party lab verified.</h3><p>Every batch has a process lot number. Match the number on your label to the original reports in our Batch Vault, from potency to pesticide testing.</p>
+            </article>
+          </div>
+          <a class="inline" href="/labresults"><svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#flask-conical"></use></svg> Explore the Batch Vault <svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#arrow-up-right"></use></svg></a>
         </div>
       </div>
     </div>
-  </div>
-  <section class="section-7">
-    <div class="w-layout-blockcontainer container-6 w-container">
-      <h1 class="heading-8">ABOUT US</h1>
-    </div>
-  </section>
-  <section class="section-8"><img src="images/carl.jpeg" loading="lazy" alt="Carl Means - Founder of Cloud 9 Canna" class="image-12">
-    <h1 class="heading-10">CARL MEANS</h1>
-    <h1 class="header-11">FOUNDER</h1>
-    <h1 class="heading-9">Welcome to Cloud 9 Canna, where a humble bedroom endeavor has blossomed into a passion-driven journey. I&#x27;m Carl Means, and my cannabis story is one of growth, both in terms of plants and personal evolution. From those early days nurturing cannabis in my bedroom to mastering the art of cultivation at a sprawling 60,000-plant organic CBD farm, I&#x27;ve honed my skills, cultivated a deep understanding of the plant, and embraced my true calling – producing small-batch, top-tier cannabis.<br><br>What sets our cannabis apart is the unwavering commitment to excellence and the pursuit of perfection. Each plant we cultivate benefits from the knowledge and experience I&#x27;ve gained over the years. We take pride in our meticulous attention to detail, sustainable practices, and our dedication to delivering a cannabis experience that exceeds your highest expectations.<br><br>Here at Cloud 9 Canna, we&#x27;re not just cultivating plants; we&#x27;re crafting moments, elevating experiences, and sharing our passion for premium cannabis with the world. Join us on this journey, explore our carefully curated strains, and discover the essence of cannabis excellence. Welcome to a world of small-batch, top-of-the-line cannabis, where quality and dedication are our guiding principles.</h1>
-  </section>
-  <div data-poster-url="https://uploads-ssl.webflow.com/6511d176a82b3561dcddfbc0/65131d1718d4238d9ef94b24_pexels-kindel-media-7667098 (720p)-poster-00001.jpg" data-video-urls="https://uploads-ssl.webflow.com/6511d176a82b3561dcddfbc0/65131d1718d4238d9ef94b24_pexels-kindel-media-7667098 (720p)-transcode.mp4,https://uploads-ssl.webflow.com/6511d176a82b3561dcddfbc0/65131d1718d4238d9ef94b24_pexels-kindel-media-7667098 (720p)-transcode.webm" data-autoplay="true" data-loop="true" data-wf-ignore="true" bind="54c880a8-49bd-eaf1-f3d9-45bdcf626b67" class="contactus w-background-video w-background-video-atom"><video id="54c880a8-49bd-eaf1-f3d9-45bdcf626b67-video" autoplay="" loop="" style="background-image:url(&quot;https://uploads-ssl.webflow.com/6511d176a82b3561dcddfbc0/65131d1718d4238d9ef94b24_pexels-kindel-media-7667098 (720p)-poster-00001.jpg&quot;)" muted="" playsinline="" data-wf-ignore="true" data-object-fit="cover">
-      <source src="https://uploads-ssl.webflow.com/6511d176a82b3561dcddfbc0/65131d1718d4238d9ef94b24_pexels-kindel-media-7667098 (720p)-transcode.mp4" data-wf-ignore="true">
-      <source src="https://uploads-ssl.webflow.com/6511d176a82b3561dcddfbc0/65131d1718d4238d9ef94b24_pexels-kindel-media-7667098 (720p)-transcode.webm" data-wf-ignore="true">
-    </video>
-    <div id="netlify" bind="54c880a8-49bd-eaf1-f3d9-45bdcf626b68" class="form-block w-form">
-      <form id="wf-form-Netlify-Form" name="wf-form-Netlify-Form" data-name="Netlify Form" method="get" data-wf-page-id="65244428b894f8792863cdb9" data-wf-element-id="54c880a8-49bd-eaf1-f3d9-45bdcf626b69">
-        <h2 class="heading-4">Get In Touch With Us</h2><input class="text-field w-input" maxlength="256" name="name-2" data-name="Name 2" placeholder="Your Name" type="text" id="name-2" required=""><input class="text-field w-input" maxlength="256" name="Email-2" data-name="Email 2" placeholder="Your Email" type="email" id="Email-2" required=""><textarea id="Description-2" name="Description-2" maxlength="5000" data-name="Description 2" placeholder="Anything else you&#x27;d like to add" class="textarea w-input"></textarea><input type="submit" data-wait="Please wait..." class="white-button w-button" value="Submit">
-      </form>
-      <div class="w-form-done">
-        <div>Thank you! Your submission has been received!</div>
+  </section><section class="place editorial"><img src="/images/editorial/ridges.webp" alt="Fog over forested mountain ridges" loading="lazy" decoding="async" >
+    <div><div class="eyebrow">Walden, Vermont</div><h2>Grown here. <em>Found here.</em></h2>
+      <a class="btn amber" href="/#findus"><svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#map-pin"></use></svg> Find in VT</a></div>
+  </section></main>
+  <aside class="carry" id="wholesale" aria-labelledby="carry-title">
+    <img src="/images/editorial/stationery.webp" alt="" loading="lazy" decoding="async" class="desk">
+    <div class="inside dispatch">
+      <div class="letter-intro">
+        <div class="eyebrow">Vermont wholesale</div>
+        <h2 id="carry-title">Carry Cloud&nbsp;9<br><em>in your dispensary.</em></h2>
+        <p>Ask Carl about pricing, lot sheets, and which small batches are available for your Vermont store.</p>
       </div>
-      <div class="w-form-fail">
-        <div>Oops! Something went wrong while submitting the form.</div>
-      </div>
-    </div>
-  </div>
-  <section bind="15abf730-c3c4-05bd-6225-f868c40c8b67" class="footer-dark">
-    <div class="container-5">
-      <div class="footer-wrapper">
-        <a href="#" class="footer-brand w-inline-block"><img src="images/Cloud9-white.png" loading="lazy" sizes="100vw" srcset="images/Cloud9-white-p-500.png 500w, images/Cloud9-white-p-800.png 800w, images/Cloud9-white-p-1080.png 1080w, images/Cloud9-white-p-1600.png 1600w, images/Cloud9-white-p-2000.png 2000w, images/Cloud9-white-p-2600.png 2600w, images/Cloud9-white.png 3347w" alt="Cloud 9 Cannabis Logo" class="image-9"></a>
-        <div class="footer-content">
-          <div id="w-node-_15abf730-c3c4-05bd-6225-f868c40c8b6d-c40c8b67" class="footer-block">
-            <div class="title-small">Company</div>
-            <a href="labresults.html" class="footer-link">Go to Testing</a>
-            <a href="mailto:carl@cloud9cannavt.com" class="footer-link">Carl@Cloud9CannaVT.com</a>
-            <a href="#" class="footer-link">VT License: SCLT-0203</a>
-          </div>
-          <div id="w-node-_15abf730-c3c4-05bd-6225-f868c40c8b76-c40c8b67" class="footer-block">
-            <div class="title-small">About</div>
-            <a href="#" class="footer-link">Terms &amp; Conditions</a>
-            <a href="#" class="footer-link">Privacy policy</a>
-            <div class="footer-social-block">
-              <a href="https://www.instagram.com/cloud_9_canna/" target="_blank" class="footer-social-link w-inline-block"><img src="images/instagram.svg" loading="lazy" alt="" class="image-10"></a>
+      <div class="correspondence">
+        <img src="/images/editorial/fan-leaf.webp" alt="" loading="lazy" decoding="async" class="pressed-leaf">
+        <div class="mailer">
+          <div class="pocket-back"></div>
+          <div class="sheet-slot">
+            <div class="harvest-sheet">
+              <div class="letterhead">
+                <img src="/images/editorial/crest.webp" alt="" loading="lazy" decoding="async" >
+                <span>Harvest No.&nbsp;020</span>
+              </div>
+              <fieldset>
+                <legend class="micro">Cultivars of interest</legend>
+                <div class="lot-choice"><label><input type="checkbox" data-pick value="Blueberry Pie" aria-label="Include Blueberry Pie in wholesale inquiry"><img src="/images/cultivars/blueberry-pie-cutout.webp" alt="" loading="lazy" decoding="async"> Blueberry Pie</label><a href="/labresults?lot=SCLT0203-020-003" aria-haspopup="dialog" aria-controls="dossier"
+    title="Lab results: SCLT0203-020-003" aria-label="Open Blueberry Pie lab results for SCLT0203-020-003">COA <svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#arrow-up-right"></use></svg></a></div><div class="lot-choice"><label><input type="checkbox" data-pick value="Golden Goat" aria-label="Include Golden Goat in wholesale inquiry"><img src="/images/cultivars/golden-goat-cutout.webp" alt="" loading="lazy" decoding="async"> Golden Goat</label><a href="/labresults?lot=SCLT0203-020-002" aria-haspopup="dialog" aria-controls="dossier"
+    title="Lab results: SCLT0203-020-002" aria-label="Open Golden Goat lab results for SCLT0203-020-002">COA <svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#arrow-up-right"></use></svg></a></div><div class="lot-choice"><label><input type="checkbox" data-pick value="Mule Fuel" aria-label="Include Mule Fuel in wholesale inquiry"><img src="/images/cultivars/mule-fuel-cutout.webp" alt="" loading="lazy" decoding="async"> Mule Fuel</label><a href="/labresults?lot=SCLT0203-020-001" aria-haspopup="dialog" aria-controls="dossier"
+    title="Lab results: SCLT0203-020-001" aria-label="Open Mule Fuel lab results for SCLT0203-020-001">COA <svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#arrow-up-right"></use></svg></a></div>
+              </fieldset>
+              <img src="/images/editorial/green-mountains.webp" alt="" loading="lazy" decoding="async" class="engraving">
             </div>
           </div>
+          <div class="pocket">
+            <img src="/images/editorial/envelope.webp" alt="" loading="lazy" decoding="async" width="1250" height="625">
+            <button type="button" class="wax-seal" data-inquiry="wholesale" aria-haspopup="dialog" aria-controls="inquiry"
+              aria-label="Open wholesale inquiry" title="Open wholesale inquiry">
+              <img src="/images/editorial/crest.webp" alt="" loading="lazy" decoding="async" >
+            </button>
+          </div>
         </div>
       </div>
+      <div class="write-carl">
+        <button class="btn" type="button" data-inquiry="wholesale" aria-haspopup="dialog" aria-controls="inquiry">
+          Wholesale Inquiries <svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#arrow-up-right"></use></svg>
+        </button>
+        <span role="status" class="micro" data-pick-count></span>
+        <a class="signature" href="mailto:carl@cloud9cannavt.com" title="Email Carl Means">
+          <img src="/images/editorial/carl.webp" alt="" loading="lazy" decoding="async" width="52" height="52">
+          <span><i>Carl Means</i><span class="micro">Founder &amp; Cultivator</span></span>
+        </a>
+      </div>
     </div>
-    <div class="footer-divider"></div>
-    <div class="footer-copyright-center">Copyright © 2024 Cloud 9 Canna</div>
-  </section>
-  <script src="https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=6511d176a82b3561dcddfbc0" type="text/javascript" integrity="sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0=" crossorigin="anonymous"></script>
-  <script src="js/webflow.js" type="text/javascript"></script>
+  </aside>
+  <footer id="netlify">
+    <div class="horizon" data-light="dusk">
+    <div class="panorama" aria-hidden="true">
+      <div class="vista">
+        <img src="/images/editorial/blue-hour.webp" alt="" loading="lazy" decoding="async" class="dusk">
+        <img src="/images/editorial/ridges.webp" alt="" loading="lazy" decoding="async" class="dawn">
+      </div>
+      <div class="wordmark">CLOUD 9</div>
+      <img src="/images/editorial/treeline.webp" alt="" loading="lazy" decoding="async" class="pines">
+    </div>
+    <div class="inside almanac">
+      <div class="local-time micro"><svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#map-pin"></use></svg> Walden, VT <time></time></div>
+      <div class="light-switch" role="group" aria-label="Mountain view">
+        <button type="button" data-scene="dawn" aria-label="Morning view" title="Morning view" aria-pressed="false"><svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#sun"></use></svg></button>
+        <button type="button" data-scene="dusk" aria-label="Dusk view" title="Dusk view" aria-pressed="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#moon"></use></svg></button>
+      </div>
+    </div>
+  </div>
+    <div class="inside colophon">
+      <div class="footer-top">
+        <div class="footer-origin">
+          <a class="brand" href="/" aria-label="Cloud 9 Cannabis home"><img src="/images/editorial/crest.webp" width="56" height="39" alt="">Cloud 9</a>
+          <span class="micro">Walden, Vermont<br>VT License: SCLT-0203</span>
+        </div>
+        <nav aria-label="Footer"><span class="micro">Explore</span><a href="/">Home</a>
+<a href="/cultivars">Cultivars</a>
+<a href="/labresults">Lab Results</a>
+<a href="/about" aria-current="page">About</a>
+<a href="/#findus">Find in VT</a></nav>
+        <div class="footer-contact">
+          <span class="micro">Connect</span>
+          <a href="mailto:carl@cloud9cannavt.com">carl@cloud9cannavt.com</a>
+          <button type="button" data-inquiry="general">Contact Carl <svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#arrow-up-right"></use></svg></button>
+          <a href="https://www.instagram.com/cloud_9_canna/" target="_blank" rel="noopener noreferrer">Instagram <svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#arrow-up-right"></use></svg></a>
+        </div>
+        <a class="summit" href="#main" aria-label="Back to top" title="Back to top">
+          <span class="round"><svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#arrow-up"></use></svg></span>
+          <span class="micro">Back to top</span>
+        </a>
+      </div>
+      <p class="health">Cannabis has not been analyzed or approved by the Food and Drug Administration (FDA). For use by individuals 21 years of age and older or registered qualifying patient only. KEEP THIS PRODUCT AWAY FROM CHILDREN AND PETS. DO NOT USE IF PREGNANT OR BREASTFEEDING. Possession or use of cannabis may carry significant legal penalties in some jurisdictions and under federal law. It may not be transported outside of the state of Vermont. The effects of edible cannabis may be delayed by two hours or more. Cannabis may be habit forming and can impair concentration, coordination, and judgment. Persons 25 years and younger may be more likely to experience harm to the developing brain. It is against the law to drive or operate machinery when under the influence of this product. National Poison Control Center 1-800-222-1222.</p>
+      <div class="footer-base">
+        <span>© <span data-year>2026</span> Cloud 9 Cannabis</span>
+        <a href="https://www.healthvermont.gov/alcohol-drugs/lets-talk-cannabis/cannabis-and-adults" target="_blank" rel="noopener noreferrer">Vermont cannabis health information <svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#arrow-up-right"></use></svg></a>
+      </div>
+    </div>
+  </footer>
+  <dialog id="dossier" class="drawer" aria-modal="true" aria-labelledby="dossier-title" data-lenis-prevent>
+      <div class="drawer-head"><span class="micro" id="dossier-title"><svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#flask-conical"></use></svg> Lab dossier</span><button class="round" type="button" data-close aria-label="Close" title="Close"><svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#x"></use></svg></button></div>
+      <div class="drawer-body"><article hidden data-dossier="SCLT0203-020-003">
+    <div class="micro lot-number">SCLT0203-020-003</div>
+    <h2>Blueberry Pie</h2>
+    <div class="results"><strong><svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#circle-check"></use></svg> PASS</strong><span>Moisture &amp; water activity · Pathogens · Pesticides</span></div>
+    <dl>
+      <div><dt>Matrix</dt><dd>Flower</dd></div>
+      <div><dt>Testing lab</dt><dd>Onward Analytics</dd></div>
+      <div><dt>Test date</dt><dd>Sep 8, 2026</dd></div>
+    </dl>
+    <div class="metrics"><div class="metric">
+    <div><span>Total THC</span><strong>24.185%</strong></div>
+    <div class="track"><div style="--value:0.24184999999999998"></div></div>
+  </div><div class="metric">
+    <div><span>Total cannabinoids</span><strong>28.257%</strong></div>
+    <div class="track"><div style="--value:0.28257"></div></div>
+  </div><div class="metric">
+    <div><span>Moisture</span><strong>11.79%</strong></div>
+    <div class="track"><div style="--value:0.11789999999999999"></div></div>
+  </div><div class="metric">
+    <div><span>Water activity</span><strong>0.53 aw</strong></div>
+    <div class="track"><div style="--value:0.53"></div></div>
+  </div></div>
+
+    <a href="/documents/Blueberry-Pie-Potency-Lot-20.pdf" download class="btn amber"><svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#download"></use></svg> Download Official COA PDF</a>
+    <div class="documents">
+      <a href="/documents/Blueberry-Pie-Potency-Lot-20.pdf" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#file-text"></use></svg> Test Results <svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#arrow-up-right"></use></svg></a><a href="/documents/Blueberry-Pie-Pathogens-Lot-20.pdf" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#file-text"></use></svg> Pathogens <svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#arrow-up-right"></use></svg></a><a href="/documents/Pesticides-Lot-20.pdf" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#file-text"></use></svg> Pesticides <svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#arrow-up-right"></use></svg></a>
+    </div>
+
+
+  </article><article hidden data-dossier="SCLT0203-020-002">
+    <div class="micro lot-number">SCLT0203-020-002</div>
+    <h2>Golden Goat</h2>
+    <div class="results"><strong><svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#circle-check"></use></svg> PASS</strong><span>Moisture &amp; water activity · Pathogens · Pesticides</span></div>
+    <dl>
+      <div><dt>Matrix</dt><dd>Flower</dd></div>
+      <div><dt>Testing lab</dt><dd>Onward Analytics</dd></div>
+      <div><dt>Test date</dt><dd>Sep 8, 2026</dd></div>
+    </dl>
+    <div class="metrics"><div class="metric">
+    <div><span>Total THC</span><strong>19.408%</strong></div>
+    <div class="track"><div style="--value:0.19408"></div></div>
+  </div><div class="metric">
+    <div><span>Total cannabinoids</span><strong>22.388%</strong></div>
+    <div class="track"><div style="--value:0.22388000000000002"></div></div>
+  </div><div class="metric">
+    <div><span>Moisture</span><strong>11.9%</strong></div>
+    <div class="track"><div style="--value:0.11900000000000001"></div></div>
+  </div><div class="metric">
+    <div><span>Water activity</span><strong>0.54 aw</strong></div>
+    <div class="track"><div style="--value:0.54"></div></div>
+  </div></div>
+
+    <a href="/documents/Golden-Goat-Potency-Lot-20.pdf" download class="btn amber"><svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#download"></use></svg> Download Official COA PDF</a>
+    <div class="documents">
+      <a href="/documents/Golden-Goat-Potency-Lot-20.pdf" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#file-text"></use></svg> Test Results <svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#arrow-up-right"></use></svg></a><a href="/documents/Golden-Goat-Pathogens-Lot-20.pdf" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#file-text"></use></svg> Pathogens <svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#arrow-up-right"></use></svg></a><a href="/documents/Pesticides-Lot-20.pdf" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#file-text"></use></svg> Pesticides <svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#arrow-up-right"></use></svg></a>
+    </div>
+
+
+  </article><article hidden data-dossier="SCLT0203-020-001">
+    <div class="micro lot-number">SCLT0203-020-001</div>
+    <h2>Mule Fuel</h2>
+    <div class="results"><strong><svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#circle-check"></use></svg> PASS</strong><span>Moisture &amp; water activity · Pathogens · Pesticides</span></div>
+    <dl>
+      <div><dt>Matrix</dt><dd>Flower</dd></div>
+      <div><dt>Testing lab</dt><dd>Onward Analytics</dd></div>
+      <div><dt>Test date</dt><dd>Aug 27, 2026</dd></div>
+    </dl>
+    <div class="metrics"><div class="metric">
+    <div><span>Total THC</span><strong>24.934%</strong></div>
+    <div class="track"><div style="--value:0.24934"></div></div>
+  </div><div class="metric">
+    <div><span>Total cannabinoids</span><strong>29.011%</strong></div>
+    <div class="track"><div style="--value:0.29011"></div></div>
+  </div><div class="metric">
+    <div><span>Moisture</span><strong>12.29%</strong></div>
+    <div class="track"><div style="--value:0.1229"></div></div>
+  </div><div class="metric">
+    <div><span>Water activity</span><strong>0.56 aw</strong></div>
+    <div class="track"><div style="--value:0.56"></div></div>
+  </div></div>
+
+    <a href="/documents/Mule-Fuel-Potency-Lot-20.pdf" download class="btn amber"><svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#download"></use></svg> Download Official COA PDF</a>
+    <div class="documents">
+      <a href="/documents/Mule-Fuel-Potency-Lot-20.pdf" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#file-text"></use></svg> Test Results <svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#arrow-up-right"></use></svg></a><a href="/documents/Mule-Fuel-Pathogens-Lot-20.pdf" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#file-text"></use></svg> Pathogens <svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#arrow-up-right"></use></svg></a><a href="/documents/Pesticides-Lot-20.pdf" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#file-text"></use></svg> Pesticides <svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#arrow-up-right"></use></svg></a>
+    </div>
+
+    <p>The lab spells the sample name “Muel Fuel” on both reports.</p>
+  </article></div>
+    </dialog>
+  <dialog id="inquiry" class="drawer" aria-modal="true" aria-labelledby="inquiry-title" data-lenis-prevent>
+    <div class="drawer-head"><span class="micro">Cloud 9 Cannabis</span><button class="round" type="button" data-close aria-label="Close" title="Close"><svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#x"></use></svg></button></div>
+    <div class="drawer-body">
+      <h2 id="inquiry-title">Wholesale inquiries</h2>
+      <p class="intro" data-buyer>Contact Carl about pricing, availability, and lot sheets for your Vermont dispensary.</p>
+      <aside class="harvest-list" data-buyer>
+        <div class="micro">Harvest 020 · Latest tested lots</div>
+        <div>
+          <span>Blueberry Pie <span data-picked="Blueberry Pie" hidden role="img" aria-label="Selected"><svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#check"></use></svg></span></span>
+          <small>Confirm with Carl</small>
+        </div><div>
+          <span>Golden Goat <span data-picked="Golden Goat" hidden role="img" aria-label="Selected"><svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#check"></use></svg></span></span>
+          <small>Confirm with Carl</small>
+        </div><div>
+          <span>Mule Fuel <span data-picked="Mule Fuel" hidden role="img" aria-label="Selected"><svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#check"></use></svg></span></span>
+          <small>Confirm with Carl</small>
+        </div>
+      </aside>
+      <form id="contact-form" action="/api/inquiry" method="post" novalidate>
+        <input type="hidden" name="kind" value="wholesale">
+        <label hidden>Website<input type="text" name="website" autocomplete="off" tabindex="-1"></label>
+        <label class="field" data-buyer>
+    Store name<input type="text" name="store" required aria-describedby="error-store" autocomplete="organization" maxlength="100">
+    <span class="field-error" id="error-store"></span>
+  </label>
+        <label class="field" data-buyer>
+    License #<input type="text" name="license" required aria-describedby="error-license" maxlength="40" placeholder="Vermont retailer license">
+    <span class="field-error" id="error-license"></span>
+  </label>
+        <label class="field" >
+    Contact name<input type="text" name="name" required aria-describedby="error-name" autocomplete="name" maxlength="100">
+    <span class="field-error" id="error-name"></span>
+  </label>
+        <label class="field" >
+    Email<input type="email" name="email" required aria-describedby="error-email" autocomplete="email" maxlength="254">
+    <span class="field-error" id="error-email"></span>
+  </label>
+        <fieldset data-buyer><legend>Strains of interest <span>(optional)</span></legend>
+          <label class="interest"><input type="checkbox" name="strains" value="Mule Fuel">Mule Fuel</label><label class="interest"><input type="checkbox" name="strains" value="Blueberry Pie">Blueberry Pie</label><label class="interest"><input type="checkbox" name="strains" value="Gas Light">Gas Light</label><label class="interest"><input type="checkbox" name="strains" value="Randy&#39;s Candy">Randy&#39;s Candy</label><label class="interest"><input type="checkbox" name="strains" value="Golden Goat">Golden Goat</label>
+        </fieldset>
+        <label class="field full">Message<textarea name="message" maxlength="3000" required rows="4" aria-describedby="error-message"></textarea>
+          <span class="field-error" id="error-message"></span>
+        </label>
+        <button type="submit" class="btn amber full"><span>Send inquiry</span> <svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#send"></use></svg></button>
+        <p role="status" class="full status"></p>
+        <a class="btn outline full" id="email-fallback" hidden>Open email draft <svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#mail"></use></svg></a>
+      </form>
+      <div class="sent" tabindex="-1" hidden><svg class="icon" aria-hidden="true" focusable="false"><use href="/vendor/lucide.svg#circle-check"></use></svg><h3>Thank you.</h3><p>Your message is on its way to Carl.</p><button class="btn outline" data-close>Done</button></div>
+      <div class="direct">Email Carl directly at <a href="mailto:carl@cloud9cannavt.com">carl@cloud9cannavt.com</a></div>
+    </div>
+  </dialog>
 </body>
 </html>

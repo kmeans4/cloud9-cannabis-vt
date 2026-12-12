@@ -1,0 +1,133 @@
+{
+  "townCenters": {
+    "Winooski": [
+      44.49,
+      -73.19
+    ],
+    "Milton": [
+      44.64,
+      -73.11
+    ],
+    "Cambridge": [
+      44.64,
+      -72.83
+    ],
+    "Barre": [
+      44.2,
+      -72.5
+    ],
+    "Bradford": [
+      44,
+      -72.13
+    ],
+    "Waitsfield": [
+      44.19,
+      -72.83
+    ],
+    "Middlebury": [
+      44.01,
+      -73.17
+    ],
+    "Brandon": [
+      43.8,
+      -73.09
+    ],
+    "Rutland": [
+      43.61,
+      -72.97
+    ]
+  },
+  "stores": [
+    {
+      "name": "Winooski Organics",
+      "town": "Winooski",
+      "region": "Northern",
+      "address": "165 E Allen St",
+      "phone": "802-899-9333",
+      "menu": "https://www.winooskiorganics.com/shop?dtche%5Bsearch%5D=Cloud+9",
+      "source": "https://www.winooskiorganics.com/"
+    },
+    {
+      "name": "Vermont Strong",
+      "town": "Barre",
+      "region": "Central",
+      "address": "69 S Main St",
+      "phone": "802-622-0132",
+      "menu": "https://vtstrong.dispensary.shop/rec/search?search=Cloud+9",
+      "source": "https://vtstrongcannabis.com/contact/"
+    },
+    {
+      "name": "Cambridge Cannabis Company",
+      "town": "Cambridge",
+      "region": "Northern",
+      "address": "185 Church St",
+      "phone": "802-899-0468",
+      "menu": "https://cambridgecannabiscompany.com/menu/?dtche%5Bsearch%5D=Cloud+9",
+      "source": "https://cambridgecannabiscompany.com/contact/"
+    },
+    {
+      "name": "Pine Grove Organics",
+      "town": "Brandon",
+      "region": "Central",
+      "address": "16 Park St",
+      "phone": "802-265-0136",
+      "menu": "https://www.pinegroveorganics.org/menu?dtche%5Bsearch%5D=Cloud+9",
+      "source": "https://www.pinegroveorganics.org/"
+    },
+    {
+      "name": "3J's",
+      "town": "Milton",
+      "region": "Northern",
+      "address": "546 US Route 7",
+      "phone": "802-891-1010",
+      "menu": "https://3jsvt.com/shop/?dtche%5Bsearch%5D=Cloud+9",
+      "source": "https://3jsvt.com/contact/"
+    },
+    {
+      "name": "Devil's Den Cannabis Co.",
+      "town": "Bradford",
+      "region": "Central",
+      "address": "214 Main St, Suite 420",
+      "phone": "802-449-3119",
+      "menu": "https://devilsden.dispensary.shop/rec/search?search=Cloud+9",
+      "source": "https://devilsdencannabis.com/contact-location/"
+    },
+    {
+      "name": "Valley Meade",
+      "town": "Waitsfield",
+      "region": "Central",
+      "address": "8 VT Route 17",
+      "phone": "802-496-5344",
+      "menu": "https://stores.dispenseapp.com/3d37e8bd37daa351/menu/categories/all?search=Cloud%25209",
+      "source": "https://valleymeade.com/contact"
+    },
+    {
+      "name": "The Gas Station",
+      "town": "Rutland",
+      "region": "Southern",
+      "address": "180 S Main St",
+      "phone": "802-855-8357",
+      "menu": "https://gasstationvt.com/menu/?dtche%5Bsearch%5D=Cloud+9",
+      "source": "https://gasstationvt.com/contact-us/"
+    },
+    {
+      "name": "Mountain Girl Cannabis",
+      "town": "Rutland",
+      "region": "Southern",
+      "address": "174 West St",
+      "phone": "802-353-0034",
+      "menu": "https://www.mountaingirlcannabis.com/menu-shop-online",
+      "source": "https://mountaingirlcannabis.com/"
+    },
+    {
+      "name": "FLORA",
+      "town": "Middlebury",
+      "region": "Central",
+      "address": "2 Park St",
+      "phone": "802-989-7948",
+      "hoursOnly": true,
+      "menu": "https://shop.floravt.com/stores/flora/products?search=Cloud+9",
+      "source": "https://floravt.com/contact-flora-cannabis-in-middlebury-vt"
+    }
+  ]
+}

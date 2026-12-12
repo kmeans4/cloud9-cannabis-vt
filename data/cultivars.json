@@ -1,0 +1,87 @@
+[
+  {
+    "slug": "mule-fuel",
+    "name": "Mule Fuel",
+    "lineage": "GMO Cookies × Lurch",
+    "lean": "Indica",
+    "profile": "Heavy indica-dominant",
+    "flavors": [
+      "Diesel",
+      "Savory GMO",
+      "Earthy musk"
+    ],
+    "time": "Evening",
+    "feel": "Unwind",
+    "meter": 83,
+    "accent": "#a994b4",
+    "notes": "Diesel and gas hit first. The savory garlic, mushroom and onion of GMO Cookies come through next, followed by earthy musk. Look for dark green and purple flower, frosty tips and short orange pistils. The early lift gives way to a heavy, settled finish."
+  },
+  {
+    "slug": "blueberry-pie",
+    "name": "Blueberry Pie",
+    "lineage": null,
+    "lean": "Hybrid",
+    "profile": "Sativa-dominant hybrid",
+    "flavors": [
+      "Fresh blueberry",
+      "Creamy vanilla"
+    ],
+    "time": "Daytime",
+    "feel": "Creative",
+    "meter": 30,
+    "accent": "#889acc",
+    "notes": "Fresh blueberry leads, bright and sweet, with a creamy vanilla finish. The berry note lingers after the first taste. This sativa-leaning hybrid has a clear, sociable feel that suits an afternoon with friends or time at a sketchbook."
+  },
+  {
+    "slug": "gas-light",
+    "name": "Gas Light",
+    "lineage": "Kid Dynamite × Banaconda",
+    "lean": "Indica",
+    "profile": "Heavy indica-dominant",
+    "flavors": [
+      "Smooth cream",
+      "Fruit",
+      "Gas"
+    ],
+    "time": "Evening",
+    "feel": "Late evening · Deep calm",
+    "meter": 96,
+    "accent": "#86b29d",
+    "notes": "Kid Dynamite brings the weight. Banaconda rounds it out with a creamy texture and a hint of fruit. A little gas cuts through the sweetness on the exhale. The character is slow and full-bodied, best suited to the end of the day."
+  },
+  {
+    "slug": "randys-candy",
+    "name": "Randy's Candy",
+    "lineage": "Kid Dynamite × Meyers Lemon",
+    "lean": "Sativa",
+    "profile": "Sativa",
+    "flavors": [
+      "Sweet citrus",
+      "Fruit candy",
+      "Lemon zest"
+    ],
+    "time": "Daytime",
+    "feel": "Energetic",
+    "meter": 18,
+    "accent": "#c99788",
+    "notes": "Bright lemon zest and a little earth on the nose give way to sweet citrus and a distinct fruit candy note. The cross pairs the spark of Meyers Lemon with a softer body feel from Kid Dynamite. A lively, focused daytime cultivar."
+  },
+  {
+    "slug": "golden-goat",
+    "name": "Golden Goat",
+    "lineage": "Hawaiian-Romulan × Island Sweet Skunk",
+    "lean": "Sativa",
+    "profile": "Sativa",
+    "flavors": [
+      "Sweet citrus",
+      "Tropical spice",
+      "Lime zest",
+      "Sage"
+    ],
+    "time": "Daytime",
+    "feel": "Mood lift",
+    "meter": 36,
+    "accent": "#d4a259",
+    "notes": "An accidental cross in Topeka, Kansas, gave Golden Goat its start. Dense, resinous buds take on a golden amber cast. Lime zest and tropical fruit meet a sweet and sour aroma, with a trace of sage and earthy spice at the finish. Bright and uplifting."
+  }
+]
